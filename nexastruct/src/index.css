@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #161616;
+  --color-accent: #b38600;
+  --color-bg-light: #f7f5f1;
+  --color-surface: #fcfbf8;
+  --color-surface-strong: #ffffff;
+  --font-sans: "DM Sans", sans-serif;
+}
+
+:root {
+  --color-primary: #161616;
+  --color-accent: #b38600;
+  --color-bg-light: #f4f2eb;
+  --color-surface: #fcfbf8;
+  --color-surface-strong: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 0.75rem;
+}
+
+body {
+  background-color: var(--color-bg-light);
+  color: var(--color-primary);
+  font-family: "DM Sans", sans-serif;
+}
+
+.section-shell {
+  @apply w-full max-w-[1200px] mx-auto px-5 sm:px-6 lg:px-10;
+}
+
+.kicker {
+  @apply text-[11px] uppercase tracking-[0.2em] font-semibold text-[var(--color-accent)];
+}
+
+.section-title {
+  @apply text-[2rem] leading-[1.08] tracking-[-0.02em] font-light text-zinc-800;
+}
+
+.section-copy {
+  @apply text-[15px] md:text-[16px] leading-[1.7] text-zinc-600 font-normal;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-zinc-900 text-white text-[14px] font-semibold tracking-wide hover:bg-black transition-colors;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-black/15 text-zinc-900 text-[13px] font-semibold hover:border-black/30 transition-colors;
+}
+
+.panel {
+  @apply rounded-[24px] border border-black/10 bg-[var(--color-surface-strong)] shadow-[0_20px_60px_-40px_rgba(0,0,0,0.28)];
+}
+
+.bg-blueprint {
+  background-image:
+    linear-gradient(rgba(80, 80, 80, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(80, 80, 80, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #c9c9c9;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #adadad;
+}
